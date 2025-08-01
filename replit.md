@@ -9,6 +9,8 @@ The website features a clean, professional design with sections for displaying w
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Color scheme: #36686D (support color) and #43af9c (main color) with white text.
+Project features: Gallery of previous prints, embedded Google form, about our team page, and simple home page with separate pages for gallery, about us, and embedded quote form.
 
 ## System Architecture
 

@@ -223,6 +223,36 @@ export default function Quote() {
               </div>
             </div>
           </div>
+
+          {/* Embedded Google Form Section */}
+          <div className="mt-16">
+            <div className="text-center mb-8">
+              <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+                Alternative Quote Request
+              </h3>
+              <p className="text-gray-600">
+                You can also submit your quote request through our Google Form below
+              </p>
+            </div>
+            
+            <div className="bg-gray-50 rounded-2xl p-4 shadow-lg">
+              <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSf_placeholder_form_id/viewform?embedded=true"
+                width="100%"
+                height={600}
+                frameBorder={0}
+                marginHeight={0}
+                marginWidth={0}
+                className="rounded-lg"
+                title="NextLayer 3D Quote Request Form"
+              >
+                Loading Google Form...
+              </iframe>
+              <p className="text-sm text-gray-500 text-center mt-4">
+                Note: Replace the form URL above with your actual Google Form link
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </div>

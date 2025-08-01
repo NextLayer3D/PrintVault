@@ -59,13 +59,13 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Company</h4>
             <ul className="space-y-2 text-gray-200">
               <li>
-                <Link href="/about">
-                  <a className="hover:text-white transition-colors">About Us</a>
+                <Link href="/about" className="hover:text-white transition-colors">
+                  About Us
                 </Link>
               </li>
               <li>
-                <Link href="/gallery">
-                  <a className="hover:text-white transition-colors">Portfolio</a>
+                <Link href="/gallery" className="hover:text-white transition-colors">
+                  Portfolio
                 </Link>
               </li>
               <li>
